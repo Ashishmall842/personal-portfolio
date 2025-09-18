@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ashish Mall | MERN Full Stack Developer</title>
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <a href="#" class="logo">Ashish<span>Mall</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <!-- resume file placed in assets/resume/ -->
+          <a href="assets/Ashish Mall018.pdf" class="btn" id="resumeBtn" view> Resume</a>
+        </li>
+        <li>
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Ashish Mall</h1>
+        <p>Web Developer & MERN Full Stack Developer</p>
+        <p>I create beautiful, functional, and responsive web applications that help businesses grow.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Hello! I'm Ashish Mall, a passionate web developer specializing in MERN stack development.</p>
+          <p>With over 4 months of experience in web development, I have developed a strong skill set in building dynamic, responsive, and user-friendly web applications. I enjoy turning complex problems into simple, beautiful and intuitive solutions.</p>
+          <p>When I'm not coding, you can find me exploring new technologies, contributing to open source projects, or sharing my knowledge through tech blogs.</p>
+          <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+        <div class="about-image">
+          <!-- put your about photo at assets/images/about-photo.png -->
+          <img src="assets/about-photo.jpg" alt="Ashish Mall">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-container">
+        <div class="skill-card">
+          <i class="fab fa-react"></i>
+          <h3>React.js</h3>
+          <p>Building dynamic and responsive user interfaces with React.js and related libraries.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fab fa-node-js"></i>
+          <h3>Node.js</h3>
+          <p>Developing robust and scalable server-side applications using Node.js and Express.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fas fa-database"></i>
+          <h3>MongoDB</h3>
+          <p>Designing and implementing efficient database solutions with MongoDB.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fab fa-js-square"></i>
+          <h3>JavaScript</h3>
+          <p>Creating interactive web experiences with modern JavaScript (ES6+).</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5 & CSS3</h3>
+          <p>Building semantic, accessible, and responsive web layouts with HTML5 and CSS3.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fab fa-git-alt"></i>
+          <h3>Git & GitHub</h3>
+          <p>Version control and collaboration using Git and GitHub workflows.</p>
+        </div>
+
+        <div class="skill-card">
+          <!-- Express has no Font Awesome branded icon; using server icon -->
+          <i class="fas fa-server"></i>
+          <h3>Express.js</h3>
+          <p>Web application framework for Node.js</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-container">
+        <div class="project-card" data-project="ecommerce">
+          <div class="project-image">
+            <!-- thumbnail placed in assets/projects/ -->
+            <img src="assets/projects/ecommerce-thumb.png" alt="E-Commerce Project" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="project-details">
+            <h3>QuickStay</h3>
+            <p>A full-stack e-commerce application built with MERN stack.</p>
+            <div class="project-links">
+              <button class="btn view-project">View Details</button>
+              <a href="#" class="btn btn-outline">Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-project="taskmanager">
+          <div class="project-image">
+            <img src="assets/projects/portfolio-thumb.png" alt="Portfolio Project" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="project-details">
+            <h3>Personal portfolio</h3>
+            <p>An HTML, CSS & JS based portfolio showcasing my work.</p>
+            <div class="project-links">
+              <button class="btn view-project">View Details</button>
+              <a href="#" class="btn btn-outline">Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <div class="certificates-container">
+        <div class="certificate-card" data-certificate="mern">
+          <div class="certificate-image">
+            <img src="assets/certificate1.png" alt="MERN Certificate" style="width:80px;height:80px;">
+          </div>
+          <div class="certificate-details">
+            <h3>MERN Stack Developer Certification</h3>
+            <p>Code Academy - 2022</p>
+            <button class="btn view-certificate">View Certificate</button>
+          </div>
+        </div>
+
+        <div class="certificate-card" data-certificate="aws">
+          <div class="certificate-image">
+            <img src="assets/certificates/aws.png" alt="AWS Certificate" style="width:80px;height:80px;">
+          </div>
+          <div class="certificate-details">
+            <h3>AWS Cloud Practitioner</h3>
+            <p>Amazon Web Services - 2021</p>
+            <button class="btn view-certificate">View Certificate</button>
+          </div>
+        </div>
+
+        <div class="certificate-card" data-certificate="react">
+          <div class="certificate-image">
+            <img src="assets/certificates/react.png" alt="React Certificate" style="width:80px;height:80px;">
+          </div>
+          <div class="certificate-details">
+            <h3>React.js Developer Certification</h3>
+            <p>Meta - 2020</p>
+            <button class="btn view-certificate">View Certificate</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals (project & certificate) -->
+  <div class="modal" id="certificateModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeCertificateModal">&times;</button>
+      <h2 id="modalCertificateTitle">Certificate Title</h2>
+      <img src="" alt="Certificate" class="certificate-image-large" id="modalCertificateImage">
+      <p id="modalCertificateDescription">Certificate description</p>
+      <p id="modalCertificateIssuer">Issuer: </p>
+      <p id="modalCertificateDate">Date: </p>
+      <a href="#" class="btn" id="modalCertificateDownload">Download Certificate</a>
+    </div>
+  </div>
+
+  <div class="modal" id="projectModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeProjectModal">&times;</button>
+      <h2 id="modalProjectTitle">Project Title</h2>
+
+      <div class="project-carousel">
+        <button class="carousel-arrow prev" id="carouselPrev">&lt;</button>
+        <button class="carousel-arrow next" id="carouselNext">&gt;</button>
+
+        <div class="carousel-container" id="carouselContainer">
+          <div class="carousel-slide"><img src="" alt="Project screenshot 1" class="carousel-image" id="carouselImage1"></div>
+          <div class="carousel-slide"><img src="" alt="Project screenshot 2" class="carousel-image" id="carouselImage2"></div>
+          <div class="carousel-slide"><img src="" alt="Project screenshot 3" class="carousel-image" id="carouselImage3"></div>
+        </div>
+
+        <div class="carousel-nav" id="carouselNav">
+          <div class="carousel-dot active" data-index="0"></div>
+          <div class="carousel-dot" data-index="1"></div>
+          <div class="carousel-dot" data-index="2"></div>
+        </div>
+      </div>
+
+      <div class="project-tech" id="modalProjectTech"></div>
+      <p id="modalProjectDescription">Project description</p>
+      <p id="modalProjectFeatures">Key features will be listed here</p>
+
+      <div class="project-links">
+        <a href="#" class="btn" id="modalProjectLive">Live Demo</a>
+        <a href="#" class="btn btn-outline" id="modalProjectGitHub">GitHub Repository</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div><h3>Email</h3><p>ashish.mall@example.com</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div><h3>Phone</h3><p>+1 (123) 456-7890</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><h3>Location</h3><p>New Delhi, India</p></div>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p>&copy; 2023 Ashish Mall. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
